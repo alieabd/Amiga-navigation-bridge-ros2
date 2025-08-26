@@ -1,0 +1,6660 @@
+{
+  "waypoints": [
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.05181410296537503
+            },
+            "real": 0.9986567472029083
+          }
+        },
+        "translation": {
+          "x": 1.568816103370871,
+          "y": 2.8332585650509334
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 5.909946046690106e-05
+        },
+        "angularVelocity": {
+          "z": -0.0023756754490428782
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.0527690046647346
+            },
+            "real": 0.9986067454942877
+          }
+        },
+        "translation": {
+          "x": 1.6757182644005997,
+          "y": 2.8441285971706454
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.23098832855580814
+        },
+        "angularVelocity": {
+          "z": 0.01235227056435137
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.05322518692644978
+            },
+            "real": 0.9985825351350005
+          }
+        },
+        "translation": {
+          "x": 1.7933691651990584,
+          "y": 2.8564653142037617
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.3981264293384739
+        },
+        "angularVelocity": {
+          "z": 0.01294078262586761
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.053660352677199534
+            },
+            "real": 0.9985592453883538
+          }
+        },
+        "translation": {
+          "x": 1.8958070640616926,
+          "y": 2.8673042785939375
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.4475929304189643
+        },
+        "angularVelocity": {
+          "z": -0.0006241752267522101
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.05423484027135471
+            },
+            "real": 0.9985282079644724
+          }
+        },
+        "translation": {
+          "x": 1.9960136297700015,
+          "y": 2.8781669459720023
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.4300113293097382
+        },
+        "angularVelocity": {
+          "z": 0.002544936201843923
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.05462686075277413
+            },
+            "real": 0.9985068382761818
+          }
+        },
+        "translation": {
+          "x": 2.129830131153213,
+          "y": 2.8926946456193017
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.42231692782904573
+        },
+        "angularVelocity": {
+          "z": 0.014944705806707443
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.05483958287545974
+            },
+            "real": 0.9984951778301413
+          }
+        },
+        "translation": {
+          "x": 2.2307028291174373,
+          "y": 2.90370088836079
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.42248315729132524
+        },
+        "angularVelocity": {
+          "z": -0.012197201106061813
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.055088806431527575
+            },
+            "real": 0.998481458719164
+          }
+        },
+        "translation": {
+          "x": 2.3395933276051735,
+          "y": 2.91573793549391
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.42326529488674847
+        },
+        "angularVelocity": {
+          "z": -0.011943707413659372
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.05534228661551836
+            },
+            "real": 0.99846744128798
+          }
+        },
+        "translation": {
+          "x": 2.444192921730773,
+          "y": 2.927280228443278
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.447338124271769
+        },
+        "angularVelocity": {
+          "z": -0.009930012162461619
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.055626736054678216
+            },
+            "real": 0.9984516343999359
+          }
+        },
+        "translation": {
+          "x": 2.564464739588046,
+          "y": 2.940620842003661
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.48797070609130955
+        },
+        "angularVelocity": {
+          "z": -0.0019123337185186148
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.055626736050997015
+            },
+            "real": 0.998451634400141
+          }
+        },
+        "translation": {
+          "x": 2.689820711082577,
+          "y": 2.954632248208882
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.49792778941616217
+        },
+        "angularVelocity": {
+          "z": 0.004864685449583845
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.05597410312262604
+            },
+            "real": 0.9984322209241936
+          }
+        },
+        "translation": {
+          "x": 2.81057758243539,
+          "y": 2.968219664500117
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.5083000976619744
+        },
+        "angularVelocity": {
+          "z": -0.0010104875787480842
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.056521159422173214
+            },
+            "real": 0.9984014015102208
+          }
+        },
+        "translation": {
+          "x": 2.9288777946768123,
+          "y": 2.9815764332492485
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.5472403204583366
+        },
+        "angularVelocity": {
+          "z": 0.004988434350369591
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.056841883442044064
+            },
+            "real": 0.9983831931111226
+          }
+        },
+        "translation": {
+          "x": 3.0722693174257683,
+          "y": 2.9981471492372016
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.5836521703320021
+        },
+        "angularVelocity": {
+          "z": 0.002501351122575809
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.057226351195633726
+            },
+            "real": 0.9983612295801726
+          }
+        },
+        "translation": {
+          "x": 3.1842037685919498,
+          "y": 3.011311039893454
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.5909979218163036
+        },
+        "angularVelocity": {
+          "z": 0.0063126241584790035
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.057903496677188505
+            },
+            "real": 0.9983221850046982
+          }
+        },
+        "translation": {
+          "x": 3.286145691100453,
+          "y": 3.0231311343829272
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.5857605892281709
+        },
+        "angularVelocity": {
+          "z": 0.009789871114485645
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.05811801677418603
+            },
+            "real": 0.9983097195390994
+          }
+        },
+        "translation": {
+          "x": 3.4031076931814734,
+          "y": 3.036802269009401
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.5902980029770059
+        },
+        "angularVelocity": {
+          "z": 0.004721178233248637
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.05820090888429219
+            },
+            "real": 0.9983048904042504
+          }
+        },
+        "translation": {
+          "x": 3.506166934915581,
+          "y": 3.049373191099698
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.591034571921738
+        },
+        "angularVelocity": {
+          "z": 0.0062412221209559565
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.05861274697042077
+            },
+            "real": 0.9982807951135699
+          }
+        },
+        "translation": {
+          "x": 3.6370377690186793,
+          "y": 3.065322198780402
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.5976485755367869
+        },
+        "angularVelocity": {
+          "z": -0.0035664808075279684
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.05861866984845894
+            },
+            "real": 0.9982804473419268
+          }
+        },
+        "translation": {
+          "x": 3.7405647036442464,
+          "y": 3.077521172192201
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6033876696215121
+        },
+        "angularVelocity": {
+          "z": -0.006872248192649016
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.05859861196619439
+            },
+            "real": 0.9982816249313795
+          }
+        },
+        "translation": {
+          "x": 3.845102644746464,
+          "y": 3.0898389049516584
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6129611836227796
+        },
+        "angularVelocity": {
+          "z": -0.004968615986048757
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.05920151858682495
+            },
+            "real": 0.9982460519315935
+          }
+        },
+        "translation": {
+          "x": 3.9567676914170735,
+          "y": 3.1037484099996155
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6115503080460186
+        },
+        "angularVelocity": {
+          "z": -0.0022216168673998126
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.05920151858690246
+            },
+            "real": 0.998246051931589
+          }
+        },
+        "translation": {
+          "x": 4.080275910098495,
+          "y": 3.118449559585447
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6096058190129726
+        },
+        "angularVelocity": {
+          "z": 0.01781146351967269
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.059575476623110905
+            },
+            "real": 0.9982238038561939
+          }
+        },
+        "translation": {
+          "x": 4.193311486188005,
+          "y": 3.133233457971048
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6180570029889553
+        },
+        "angularVelocity": {
+          "z": -0.0060284525862210605
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.05996489409902432
+            },
+            "real": 0.9982004866136326
+          }
+        },
+        "translation": {
+          "x": 4.3082037405504,
+          "y": 3.1470470366832357
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.608222464688206
+        },
+        "angularVelocity": {
+          "z": 0.007000784692000227
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.060275912637598385
+            },
+            "real": 0.9981817541689012
+          }
+        },
+        "translation": {
+          "x": 4.431149903812848,
+          "y": 3.163445880282258
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6138382567434819
+        },
+        "angularVelocity": {
+          "z": -0.00038345162195988565
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06058795495247357
+            },
+            "real": 0.9981628623199107
+          }
+        },
+        "translation": {
+          "x": 4.5387551843633815,
+          "y": 3.1765061985653413
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6157531358171625
+        },
+        "angularVelocity": {
+          "z": -0.009711907826559599
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.061079836054115176
+            },
+            "real": 0.99813288375226
+          }
+        },
+        "translation": {
+          "x": 4.646501978230882,
+          "y": 3.1916000608527915
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6137654771549197
+        },
+        "angularVelocity": {
+          "z": -0.003643004747733111
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.060999728142938685
+            },
+            "real": 0.9981377826565266
+          }
+        },
+        "translation": {
+          "x": 4.779823333852562,
+          "y": 3.207967252900849
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.612764067328133
+        },
+        "angularVelocity": {
+          "z": -0.005884439883671464
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06138456278028817
+            },
+            "real": 0.998114189585677
+          }
+        },
+        "translation": {
+          "x": 4.909966445317903,
+          "y": 3.2261683751474086
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6056823070047018
+        },
+        "angularVelocity": {
+          "z": -0.0012573435001084071
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.061523676401373836
+            },
+            "real": 0.9981056242913667
+          }
+        },
+        "translation": {
+          "x": 5.032382216323046,
+          "y": 3.2413102592901324
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6177572252298266
+        },
+        "angularVelocity": {
+          "z": -0.008361048266796504
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06184219654715871
+            },
+            "real": 0.998085939549407
+          }
+        },
+        "translation": {
+          "x": 5.131321072324764,
+          "y": 3.2558752680263043
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6055631047868574
+        },
+        "angularVelocity": {
+          "z": -0.006039372373831961
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06208451957117366
+            },
+            "real": 0.9980708954927082
+          }
+        },
+        "translation": {
+          "x": 5.241090065926503,
+          "y": 3.269579066649333
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6099620218518492
+        },
+        "angularVelocity": {
+          "z": 0.006620604800245791
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.062456878805034005
+            },
+            "real": 0.9980476633357414
+          }
+        },
+        "translation": {
+          "x": 5.350832599548843,
+          "y": 3.2860994112383124
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.617468736458911
+        },
+        "angularVelocity": {
+          "z": -0.001875891577419859
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06245687880403132
+            },
+            "real": 0.9980476633358041
+          }
+        },
+        "translation": {
+          "x": 5.487796720448024,
+          "y": 3.3033089766132133
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.634879248291988
+        },
+        "angularVelocity": {
+          "z": -0.00252531512561952
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06338322143824962
+            },
+            "real": 0.9979892620865767
+          }
+        },
+        "translation": {
+          "x": 5.616981021098135,
+          "y": 3.3229599371693106
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6246318711801068
+        },
+        "angularVelocity": {
+          "z": 0.010306415603493081
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06333638674291003
+            },
+            "real": 0.9979922354980286
+          }
+        },
+        "translation": {
+          "x": 5.718560936010126,
+          "y": 3.3359116336517305
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6241147740122196
+        },
+        "angularVelocity": {
+          "z": 0.00844913449684714
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06403084653418495
+            },
+            "real": 0.9979479198295449
+          }
+        },
+        "translation": {
+          "x": 5.833744753277146,
+          "y": 3.354270789402824
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6291939629884065
+        },
+        "angularVelocity": {
+          "z": 0.0031634078381476767
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06427672875183645
+            },
+            "real": 0.9979321129921428
+          }
+        },
+        "translation": {
+          "x": 5.955975934779498,
+          "y": 3.370058743079152
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6212140336632505
+        },
+        "angularVelocity": {
+          "z": -0.005890006729295721
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06466268257678094
+            },
+            "real": 0.9979071787906801
+          }
+        },
+        "translation": {
+          "x": 6.084499011508134,
+          "y": 3.3899848464306643
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6277313040907015
+        },
+        "angularVelocity": {
+          "z": 0.0090005623137486
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.0646195067585522
+            },
+            "real": 0.997909975572086
+          }
+        },
+        "translation": {
+          "x": 6.190161086504568,
+          "y": 3.403732630394538
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6279658274354883
+        },
+        "angularVelocity": {
+          "z": -0.0008505702977079834
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06519303216909991
+            },
+            "real": 0.9978726715150579
+          }
+        },
+        "translation": {
+          "x": 6.34093012716858,
+          "y": 3.426721810106154
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6271645310420534
+        },
+        "angularVelocity": {
+          "z": 0.005710270780998514
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06505637802218558
+            },
+            "real": 0.997881590008872
+          }
+        },
+        "translation": {
+          "x": 6.471311065770416,
+          "y": 3.4437957610226415
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.627431619191745
+        },
+        "angularVelocity": {
+          "z": 0.005153276198104214
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06585622150084086
+            },
+            "real": 0.99782912269067
+          }
+        },
+        "translation": {
+          "x": 6.617481681232485,
+          "y": 3.466628829947524
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6339636624338473
+        },
+        "angularVelocity": {
+          "z": -0.0056029923445164555
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06625371141950241
+            },
+            "real": 0.9978028090375078
+          }
+        },
+        "translation": {
+          "x": 6.733905402228527,
+          "y": 3.4858009674186534
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6328145115891385
+        },
+        "angularVelocity": {
+          "z": -0.005438226969529803
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06618265659711633
+            },
+            "real": 0.9978075245084836
+          }
+        },
+        "translation": {
+          "x": 6.864834314065193,
+          "y": 3.503257911499686
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6310642970265498
+        },
+        "angularVelocity": {
+          "z": 0.006411904208180945
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.0664183963675418
+            },
+            "real": 0.997791860371673
+          }
+        },
+        "translation": {
+          "x": 6.97115617134995,
+          "y": 3.5174707371468603
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6344259498055275
+        },
+        "angularVelocity": {
+          "z": -0.011000203158932503
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.0668194946623291
+            },
+            "real": 0.9977650801331298
+          }
+        },
+        "translation": {
+          "x": 7.087875350041325,
+          "y": 3.5370711228384693
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6369495076535969
+        },
+        "angularVelocity": {
+          "z": -0.008380592949904352
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06740067166032003
+            },
+            "real": 0.9977259891672351
+          }
+        },
+        "translation": {
+          "x": 7.217206850609246,
+          "y": 3.5581864066491717
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6349086550317835
+        },
+        "angularVelocity": {
+          "z": -0.0013228870776901477
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06740067178704073
+            },
+            "real": 0.9977259891586746
+          }
+        },
+        "translation": {
+          "x": 7.324561715334382,
+          "y": 3.5727574584087916
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6295175516161884
+        },
+        "angularVelocity": {
+          "z": -0.007633018976327351
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06780629331838224
+            },
+            "real": 0.9976985048532555
+          }
+        },
+        "translation": {
+          "x": 7.454863756575853,
+          "y": 3.5946407671471636
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.626732077580044
+        },
+        "angularVelocity": {
+          "z": 0.012056339382411232
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06775426994014547
+            },
+            "real": 0.9977020391403828
+          }
+        },
+        "translation": {
+          "x": 7.555971349059542,
+          "y": 3.6084392490865107
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.633571831453589
+        },
+        "angularVelocity": {
+          "z": 0.014037368662370637
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.0677542699401435
+            },
+            "real": 0.9977020391403829
+          }
+        },
+        "translation": {
+          "x": 7.681894075580129,
+          "y": 3.625621396494943
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6322333616542207
+        },
+        "angularVelocity": {
+          "z": -0.0006781747828305453
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06808364122660199
+            },
+            "real": 0.9976796168095885
+          }
+        },
+        "translation": {
+          "x": 7.799987364726038,
+          "y": 3.6453137488904113
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6301211185933415
+        },
+        "angularVelocity": {
+          "z": 0.009240078041144885
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06821611840230403
+            },
+            "real": 0.9976705674670987
+          }
+        },
+        "translation": {
+          "x": 7.919777653214122,
+          "y": 3.661748939650933
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6293712797554446
+        },
+        "angularVelocity": {
+          "z": 0.010227733117279616
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06852321849904913
+            },
+            "real": 0.997649521889592
+          }
+        },
+        "translation": {
+          "x": 8.038961212721492,
+          "y": 3.6815478001422064
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6376497934190225
+        },
+        "angularVelocity": {
+          "z": -0.003094377021813123
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06852321849905771
+            },
+            "real": 0.9976495218895914
+          }
+        },
+        "translation": {
+          "x": 8.160812076382546,
+          "y": 3.6983657103809597
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6353442773962638
+        },
+        "angularVelocity": {
+          "z": -0.007268332981981108
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06885124622844756
+            },
+            "real": 0.9976269372329467
+          }
+        },
+        "translation": {
+          "x": 8.28786016834713,
+          "y": 3.719654994682637
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6373259237762057
+        },
+        "angularVelocity": {
+          "z": 0.00473365624378112
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06885124622847905
+            },
+            "real": 0.9976269372329445
+          }
+        },
+        "translation": {
+          "x": 8.393821463319327,
+          "y": 3.734350834550195
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6336817852727826
+        },
+        "angularVelocity": {
+          "z": -0.0024136339051113592
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06949216974567766
+            },
+            "real": 0.9975824970116697
+          }
+        },
+        "translation": {
+          "x": 8.510460577705794,
+          "y": 3.7540405861541286
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6424577987462133
+        },
+        "angularVelocity": {
+          "z": 0.00851654637157418
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06924418420643451
+            },
+            "real": 0.9975997408548106
+          }
+        },
+        "translation": {
+          "x": 8.626463296473485,
+          "y": 3.7702444883135957
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6347939512682005
+        },
+        "angularVelocity": {
+          "z": -0.0017298920533517087
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.06975601697061644
+            },
+            "real": 0.9975640822004345
+          }
+        },
+        "translation": {
+          "x": 8.746650156642847,
+          "y": 3.7904443242465256
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6385383830000425
+        },
+        "angularVelocity": {
+          "z": -0.00020984803812182026
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.07006564507851841
+            },
+            "real": 0.9975423827485883
+          }
+        },
+        "translation": {
+          "x": 8.884734858919094,
+          "y": 3.809905265907387
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6316012699118291
+        },
+        "angularVelocity": {
+          "z": -0.006381089264414091
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.07033596768556666
+            },
+            "real": 0.9975233589494208
+          }
+        },
+        "translation": {
+          "x": 9.016154588944493,
+          "y": 3.8317736642246754
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6300312212102294
+        },
+        "angularVelocity": {
+          "z": -0.004229958634218918
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.0703359676852095
+            },
+            "real": 0.997523358949446
+          }
+        },
+        "translation": {
+          "x": 9.138285155043976,
+          "y": 3.8490827187283037
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6331434308773536
+        },
+        "angularVelocity": {
+          "z": -0.0018617767077651962
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.07052563927940723
+            },
+            "real": 0.9975099669698699
+          }
+        },
+        "translation": {
+          "x": 9.253212451643673,
+          "y": 3.869026206111996
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6294270786937605
+        },
+        "angularVelocity": {
+          "z": 0.0018918727723317742
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.0705256392794515
+            },
+            "real": 0.9975099669698667
+          }
+        },
+        "translation": {
+          "x": 9.357998592196639,
+          "y": 3.883917759112448
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6360841324620561
+        },
+        "angularVelocity": {
+          "z": -0.00667096447501164
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.07129812854708166
+            },
+            "real": 0.9974550500477121
+          }
+        },
+        "translation": {
+          "x": 9.476274570456962,
+          "y": 3.904445426970593
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.630504666441888
+        },
+        "angularVelocity": {
+          "z": 0.005128087925428133
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.07129812854699967
+            },
+            "real": 0.997455050047718
+          }
+        },
+        "translation": {
+          "x": 9.626974889852994,
+          "y": 3.9261002099487423
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6327532181647293
+        },
+        "angularVelocity": {
+          "z": 0.0021659038040376098
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.07157289615323421
+            },
+            "real": 0.9974353716087265
+          }
+        },
+        "translation": {
+          "x": 9.765381967317564,
+          "y": 3.949555874208352
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6446494971418901
+        },
+        "angularVelocity": {
+          "z": 0.006840791161517014
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.07197865048338649
+            },
+            "real": 0.9974061729679592
+          }
+        },
+        "translation": {
+          "x": 9.883778373611722,
+          "y": 3.9701928595881184
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.5697666713678042
+        },
+        "angularVelocity": {
+          "z": -0.006580522729943401
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.07197864812176155
+            },
+            "real": 0.9974061731383878
+          }
+        },
+        "translation": {
+          "x": 9.996318720900426,
+          "y": 3.9865212119564286
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6356050943944724
+        },
+        "angularVelocity": {
+          "z": -0.0032301597079948986
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.07587377414018188
+            },
+            "real": 0.9971174305956769
+          }
+        },
+        "translation": {
+          "x": 10.122507695639818,
+          "y": 4.00831647406256
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6265830616366856
+        },
+        "angularVelocity": {
+          "z": 0.10236860130003278
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.09581186345595666
+            },
+            "real": 0.9953994609306844
+          }
+        },
+        "translation": {
+          "x": 10.228871056955642,
+          "y": 4.027029168434296
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6295161206074786
+        },
+        "angularVelocity": {
+          "z": 0.23817052697918353
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.12365347143384084
+            },
+            "real": 0.9923254602207686
+          }
+        },
+        "translation": {
+          "x": 10.34876462458964,
+          "y": 4.053208559951818
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6279337350670022
+        },
+        "angularVelocity": {
+          "z": 0.3088193461032637
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.1383407924915979
+            },
+            "real": 0.9903846854292511
+          }
+        },
+        "translation": {
+          "x": 10.441639978302454,
+          "y": 4.080915578698097
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6297879390555577
+        },
+        "angularVelocity": {
+          "z": 0.29029576130774265
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.16665664737063224
+            },
+            "real": 0.9860149907010445
+          }
+        },
+        "translation": {
+          "x": 10.558999861219501,
+          "y": 4.1185486444871335
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6277101035475213
+        },
+        "angularVelocity": {
+          "z": 0.24778509145086777
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.1926656326260817
+            },
+            "real": 0.9812644669021658
+          }
+        },
+        "translation": {
+          "x": 10.657148642314311,
+          "y": 4.15734410943871
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6325816255407705
+        },
+        "angularVelocity": {
+          "z": 0.21883092023663506
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.2174038706595816
+            },
+            "real": 0.9760817368551836
+          }
+        },
+        "translation": {
+          "x": 10.746402537527949,
+          "y": 4.196136405223294
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6378886828202367
+        },
+        "angularVelocity": {
+          "z": 0.24063981959706432
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.22923535115005186
+            },
+            "real": 0.9733710257569373
+          }
+        },
+        "translation": {
+          "x": 10.841298816633085,
+          "y": 4.240903985259485
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6308399747613314
+        },
+        "angularVelocity": {
+          "z": 0.2340942959789899
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.25384118187671634
+            },
+            "real": 0.9672459120530993
+          }
+        },
+        "translation": {
+          "x": 10.948868578803596,
+          "y": 4.299793189491723
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6243199943340196
+        },
+        "angularVelocity": {
+          "z": 0.24552866447764082
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.29074266682605454
+            },
+            "real": 0.9568012864157708
+          }
+        },
+        "translation": {
+          "x": 11.05784707826154,
+          "y": 4.363737662949713
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6277713698981315
+        },
+        "angularVelocity": {
+          "z": 0.23564588152547805
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.3030183713797953
+            },
+            "real": 0.9529847147810591
+          }
+        },
+        "translation": {
+          "x": 11.146192630889107,
+          "y": 4.418323982592304
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6070374765265114
+        },
+        "angularVelocity": {
+          "z": 0.23930186393777267
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.32911076016884494
+            },
+            "real": 0.9442913255670016
+          }
+        },
+        "translation": {
+          "x": 11.233727350917698,
+          "y": 4.484223583926543
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6331600895167893
+        },
+        "angularVelocity": {
+          "z": 0.2722206595862597
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.34230781271064464
+            },
+            "real": 0.9395878678214477
+          }
+        },
+        "translation": {
+          "x": 11.307761767903537,
+          "y": 4.54594021333608
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6262484246526774
+        },
+        "angularVelocity": {
+          "z": 0.24222633490659418
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.3809249054236289
+            },
+            "real": 0.9246059790137632
+          }
+        },
+        "translation": {
+          "x": 11.39400131591005,
+          "y": 4.617502703736284
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6305332251013873
+        },
+        "angularVelocity": {
+          "z": 0.23106641853119625
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.406433298052416
+            },
+            "real": 0.9136804552108116
+          }
+        },
+        "translation": {
+          "x": 11.489340812468336,
+          "y": 4.7168662751761765
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6316684412949602
+        },
+        "angularVelocity": {
+          "z": 0.25361140194854437
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.43080465954812003
+            },
+            "real": 0.902445203495275
+          }
+        },
+        "translation": {
+          "x": 11.562221331943103,
+          "y": 4.792326649349078
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6228674176305219
+        },
+        "angularVelocity": {
+          "z": 0.24628316886069382
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.4557455906208347
+            },
+            "real": 0.8901100811864039
+          }
+        },
+        "translation": {
+          "x": 11.647096510337246,
+          "y": 4.886130986017085
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6340342924071618
+        },
+        "angularVelocity": {
+          "z": 0.2734250763475953
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.48054255783934957
+            },
+            "real": 0.8769714078037067
+          }
+        },
+        "translation": {
+          "x": 11.701640741591342,
+          "y": 4.966227269612147
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6372666566393245
+        },
+        "angularVelocity": {
+          "z": 0.24733764993774404
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.5040280371965334
+            },
+            "real": 0.8636872916280579
+          }
+        },
+        "translation": {
+          "x": 11.761528831904277,
+          "y": 5.043334163682793
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6191993458934344
+        },
+        "angularVelocity": {
+          "z": 0.2688748092182837
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.5162852912069376
+            },
+            "real": 0.8564166614933222
+          }
+        },
+        "translation": {
+          "x": 11.80898245561286,
+          "y": 5.129327740229818
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6441380702341323
+        },
+        "angularVelocity": {
+          "z": 0.2567004278341429
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.5391545230518503
+            },
+            "real": 0.8422068631118674
+          }
+        },
+        "translation": {
+          "x": 11.856349119782838,
+          "y": 5.2246986410411855
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.638427714945465
+        },
+        "angularVelocity": {
+          "z": 0.26899557066525315
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.5507623522369788
+            },
+            "real": 0.8346621060994623
+          }
+        },
+        "translation": {
+          "x": 11.904989360501325,
+          "y": 5.309871309587087
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6377915763248686
+        },
+        "angularVelocity": {
+          "z": 0.2689575970737611
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.5741169366186796
+            },
+            "real": 0.8187733160573707
+          }
+        },
+        "translation": {
+          "x": 11.949860442900796,
+          "y": 5.4271872584004175
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6375456781760707
+        },
+        "angularVelocity": {
+          "z": 0.2614121761749858
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.6082566765330473
+            },
+            "real": 0.7937403955028193
+          }
+        },
+        "translation": {
+          "x": 11.995069491373762,
+          "y": 5.537414520600561
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6308148656444141
+        },
+        "angularVelocity": {
+          "z": 0.27146889039002875
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.6193289611294761
+            },
+            "real": 0.785131605468971
+          }
+        },
+        "translation": {
+          "x": 12.019292759965793,
+          "y": 5.632575788565372
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6334610490585325
+        },
+        "angularVelocity": {
+          "z": 0.26023494534896097
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.649816925378521
+            },
+            "real": 0.7600907600356721
+          }
+        },
+        "translation": {
+          "x": 12.052159610763795,
+          "y": 5.736851303682643
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6375904259974354
+        },
+        "angularVelocity": {
+          "z": 0.24515522563547698
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.6699205304436934
+            },
+            "real": 0.742432813721242
+          }
+        },
+        "translation": {
+          "x": 12.07918793495682,
+          "y": 5.8196082899256405
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6138601920701474
+        },
+        "angularVelocity": {
+          "z": 0.26113615039355037
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.679697831237866
+            },
+            "real": 0.7334922345945739
+          }
+        },
+        "translation": {
+          "x": 12.088145738053745,
+          "y": 5.915773564460368
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6257654194916574
+        },
+        "angularVelocity": {
+          "z": 0.2670702974287092
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.7005193610351099
+            },
+            "real": 0.7136333966505221
+          }
+        },
+        "translation": {
+          "x": 12.108050783559367,
+          "y": 5.997716045305867
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.616433142194576
+        },
+        "angularVelocity": {
+          "z": 0.26949078729314113
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.7208806500289531
+            },
+            "real": 0.6930592243191299
+          }
+        },
+        "translation": {
+          "x": 12.10813178624949,
+          "y": 6.123339803973683
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6285761993915516
+        },
+        "angularVelocity": {
+          "z": 0.2722792166362252
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.7394008680229553
+            },
+            "real": 0.6732654427244131
+          }
+        },
+        "translation": {
+          "x": 12.116912552372133,
+          "y": 6.236531186997018
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6345501421674671
+        },
+        "angularVelocity": {
+          "z": 0.2526954326856227
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.7582480448000357
+            },
+            "real": 0.6519661820653914
+          }
+        },
+        "translation": {
+          "x": 12.103258060417415,
+          "y": 6.360323996662413
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6401089409570863
+        },
+        "angularVelocity": {
+          "z": 0.25879373396785343
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.7757831999983923
+            },
+            "real": 0.6309995456418764
+          }
+        },
+        "translation": {
+          "x": 12.103023324379352,
+          "y": 6.454118835434379
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6349041925476828
+        },
+        "angularVelocity": {
+          "z": 0.255588229296227
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.784218006037514
+            },
+            "real": 0.6204853898413286
+          }
+        },
+        "translation": {
+          "x": 12.079939068357465,
+          "y": 6.562856477100015
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6436825681934167
+        },
+        "angularVelocity": {
+          "z": 0.22946647758303257
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.7988069671683635
+            },
+            "real": 0.601587424405864
+          }
+        },
+        "translation": {
+          "x": 12.06463682222733,
+          "y": 6.680854089307213
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6214692312659547
+        },
+        "angularVelocity": {
+          "z": 0.21182214239975694
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.8127798248927243
+            },
+            "real": 0.5825709881614021
+          }
+        },
+        "translation": {
+          "x": 12.027955319750921,
+          "y": 6.7937089959488555
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6242694066103555
+        },
+        "angularVelocity": {
+          "z": 0.2115135759159189
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.8321569456306842
+            },
+            "real": 0.5545401859546434
+          }
+        },
+        "translation": {
+          "x": 11.997831938542895,
+          "y": 6.916765357239823
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6342308312313543
+        },
+        "angularVelocity": {
+          "z": 0.22150813836807676
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.8385334672216793
+            },
+            "real": 0.5448500934653392
+          }
+        },
+        "translation": {
+          "x": 11.949199911890723,
+          "y": 7.029272761499352
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6277515897998375
+        },
+        "angularVelocity": {
+          "z": 0.21780429743232615
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.850755519445295
+            },
+            "real": 0.5255616482710341
+          }
+        },
+        "translation": {
+          "x": 11.909486542638428,
+          "y": 7.143920971363727
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6224614382382349
+        },
+        "angularVelocity": {
+          "z": 0.20128798917357155
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.8624379313127349
+            },
+            "real": 0.5061628341087582
+          }
+        },
+        "translation": {
+          "x": 11.864389907586466,
+          "y": 7.227968897233512
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.636500717760519
+        },
+        "angularVelocity": {
+          "z": 0.19705982147016163
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.8787510941917844
+            },
+            "real": 0.47728033110190243
+          }
+        },
+        "translation": {
+          "x": 11.798352843979632,
+          "y": 7.368790547710347
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.647077284374405
+        },
+        "angularVelocity": {
+          "z": 0.17225835949794996
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.8890435513313184
+            },
+            "real": 0.45782263359973524
+          }
+        },
+        "translation": {
+          "x": 11.756117842296142,
+          "y": 7.458344958033783
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6300894928032527
+        },
+        "angularVelocity": {
+          "z": 0.1911198270520559
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.8940788566336888
+            },
+            "real": 0.44790958699339717
+          }
+        },
+        "translation": {
+          "x": 11.684992786922123,
+          "y": 7.555494576566221
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6371971668957027
+        },
+        "angularVelocity": {
+          "z": 0.20691988501863368
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9034985293255312
+            },
+            "real": 0.42859118925451806
+          }
+        },
+        "translation": {
+          "x": 11.63816606911022,
+          "y": 7.638084023473844
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6339291400659799
+        },
+        "angularVelocity": {
+          "z": 0.2201575871597716
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9128941465925141
+            },
+            "real": 0.4081963707789739
+          }
+        },
+        "translation": {
+          "x": 11.5774085270742,
+          "y": 7.709232682719959
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6353706226565928
+        },
+        "angularVelocity": {
+          "z": 0.21158855757234482
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9174229365352363
+            },
+            "real": 0.3979135025593674
+          }
+        },
+        "translation": {
+          "x": 11.509405649236394,
+          "y": 7.784034523850676
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6253906899071363
+        },
+        "angularVelocity": {
+          "z": 0.2325508040550755
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9259311896086598
+            },
+            "real": 0.3776922452339894
+          }
+        },
+        "translation": {
+          "x": 11.432060340139065,
+          "y": 7.880999481790491
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6271804157241121
+        },
+        "angularVelocity": {
+          "z": 0.18792581497062014
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9338505751949776
+            },
+            "real": 0.3576633937209809
+          }
+        },
+        "translation": {
+          "x": 11.373267632626348,
+          "y": 7.954052574782537
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6243170716582396
+        },
+        "angularVelocity": {
+          "z": 0.18034433882072154
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9417428573869485
+            },
+            "real": 0.33633374876848976
+          }
+        },
+        "translation": {
+          "x": 11.280627014121665,
+          "y": 8.033311503253769
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6253217631826016
+        },
+        "angularVelocity": {
+          "z": 0.22213011535502591
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9455050877199255
+            },
+            "real": 0.32560732346760274
+          }
+        },
+        "translation": {
+          "x": 11.200764214099571,
+          "y": 8.097045690125922
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6185998874583669
+        },
+        "angularVelocity": {
+          "z": 0.19592757027757035
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9552888676407959
+            },
+            "real": 0.2956741100630317
+          }
+        },
+        "translation": {
+          "x": 11.10805001320441,
+          "y": 8.179784028488498
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6397364525112285
+        },
+        "angularVelocity": {
+          "z": 0.20127265042651876
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.961480378837325
+            },
+            "real": 0.27487357295824916
+          }
+        },
+        "translation": {
+          "x": 11.031448465751293,
+          "y": 8.245506601940932
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6323346469949719
+        },
+        "angularVelocity": {
+          "z": 0.20006487268765277
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9643269983400398
+            },
+            "real": 0.2647138837924615
+          }
+        },
+        "translation": {
+          "x": 10.947745266001139,
+          "y": 8.296747308781004
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6322828503722422
+        },
+        "angularVelocity": {
+          "z": 0.19968505490766594
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.969815528597523
+            },
+            "real": 0.24383978447149893
+          }
+        },
+        "translation": {
+          "x": 10.857288225933463,
+          "y": 8.348102895084109
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6317187108306076
+        },
+        "angularVelocity": {
+          "z": 0.19626938241340997
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9723409610566544
+            },
+            "real": 0.23356595524909407
+          }
+        },
+        "translation": {
+          "x": 10.766330736650675,
+          "y": 8.407237819132224
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6369983035533283
+        },
+        "angularVelocity": {
+          "z": 0.20817635966704662
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9772697654990466
+            },
+            "real": 0.21199954113497127
+          }
+        },
+        "translation": {
+          "x": 10.654067780031205,
+          "y": 8.460187414963057
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6328212068865128
+        },
+        "angularVelocity": {
+          "z": 0.21184123471249405
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9819036754641622
+            },
+            "real": 0.1893810236268918
+          }
+        },
+        "translation": {
+          "x": 10.546684273738665,
+          "y": 8.515849070905617
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6192323226521412
+        },
+        "angularVelocity": {
+          "z": 0.04289231225386625
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9832753530037455
+            },
+            "real": 0.18212517721435387
+          }
+        },
+        "translation": {
+          "x": 10.452082192729668,
+          "y": 8.563687102981953
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6346051605786329
+        },
+        "angularVelocity": {
+          "z": 0.06677112185141701
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9839436701963089
+            },
+            "real": 0.17847928137634736
+          }
+        },
+        "translation": {
+          "x": 10.339590721497885,
+          "y": 8.606305733100685
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6352064776884002
+        },
+        "angularVelocity": {
+          "z": 0.061314495695390894
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9850920208390873
+            },
+            "real": 0.17202822582112226
+          }
+        },
+        "translation": {
+          "x": 10.238012819585878,
+          "y": 8.652429291041567
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6295918015878694
+        },
+        "angularVelocity": {
+          "z": 0.049967221529807634
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9862073403557621
+            },
+            "real": 0.1655145970251991
+          }
+        },
+        "translation": {
+          "x": 10.144178389959796,
+          "y": 8.68583306802556
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6344500160323641
+        },
+        "angularVelocity": {
+          "z": 0.046347751723760655
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9866799480609945
+            },
+            "real": 0.16267353839624113
+          }
+        },
+        "translation": {
+          "x": 10.02422474991187,
+          "y": 8.733639070129113
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6259552233060736
+        },
+        "angularVelocity": {
+          "z": 0.06931619344858939
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9880049107180038
+            },
+            "real": 0.15442246079216934
+          }
+        },
+        "translation": {
+          "x": 9.908014124832473,
+          "y": 8.771595379148168
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6319819936646912
+        },
+        "angularVelocity": {
+          "z": 0.12120616290901415
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9895398489498107
+            },
+            "real": 0.14425979114218096
+          }
+        },
+        "translation": {
+          "x": 9.809277564434046,
+          "y": 8.807135301847078
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6332785302908636
+        },
+        "angularVelocity": {
+          "z": 0.12203499244041068
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9913496427113574
+            },
+            "real": 0.13124742243588597
+          }
+        },
+        "translation": {
+          "x": 9.708959921373417,
+          "y": 8.835754294724369
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6346424050800004
+        },
+        "angularVelocity": {
+          "z": 0.13155437671263573
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9921737720207668
+            },
+            "real": 0.1248647512874762
+          }
+        },
+        "translation": {
+          "x": 9.61137312570094,
+          "y": 8.86156740798681
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6360810237229166
+        },
+        "angularVelocity": {
+          "z": 0.12524005126620902
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.993717271578042
+            },
+            "real": 0.11191954327771308
+          }
+        },
+        "translation": {
+          "x": 9.51406192112952,
+          "y": 8.889663703824342
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6199945145330358
+        },
+        "angularVelocity": {
+          "z": 0.11235220097832817
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9951035119364039
+            },
+            "real": 0.09883825439492204
+          }
+        },
+        "translation": {
+          "x": 9.38899734515871,
+          "y": 8.917184831723691
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6373091432395579
+        },
+        "angularVelocity": {
+          "z": 0.11505304511103723
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9963434505577088
+            },
+            "real": 0.08543844878483338
+          }
+        },
+        "translation": {
+          "x": 9.271080722829755,
+          "y": 8.942937129626824
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6334064875455298
+        },
+        "angularVelocity": {
+          "z": 0.12045860964124123
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9968693114922557
+            },
+            "real": 0.07906690714171245
+          }
+        },
+        "translation": {
+          "x": 9.171620057153435,
+          "y": 8.959388906885552
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.635418016363806
+        },
+        "angularVelocity": {
+          "z": 0.13100652145729633
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.997821635198769
+            },
+            "real": 0.06596957123746458
+          }
+        },
+        "translation": {
+          "x": 9.075988068292459,
+          "y": 8.976478534905857
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6300228004175746
+        },
+        "angularVelocity": {
+          "z": 0.11578134590996908
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9985801468304959
+            },
+            "real": 0.05326997612150165
+          }
+        },
+        "translation": {
+          "x": 8.927115917818572,
+          "y": 8.994309495407098
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6300289777020015
+        },
+        "angularVelocity": {
+          "z": 0.13505023182947692
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9991846566156215
+            },
+            "real": 0.04037353073391475
+          }
+        },
+        "translation": {
+          "x": 8.807713697242397,
+          "y": 9.008634240797454
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6387507337829799
+        },
+        "angularVelocity": {
+          "z": 0.1271478118257075
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9995769809254164
+            },
+            "real": 0.029083658711201592
+          }
+        },
+        "translation": {
+          "x": 8.70296139105837,
+          "y": 9.016465527214892
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.638630506613815
+        },
+        "angularVelocity": {
+          "z": 0.10107680378194875
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9997148680311526
+            },
+            "real": 0.02387849738687533
+          }
+        },
+        "translation": {
+          "x": 8.583872608865189,
+          "y": 9.024696199249773
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.649644253156869
+        },
+        "angularVelocity": {
+          "z": 0.08872924618092713
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9998444502907425
+            },
+            "real": 0.01763732470651012
+          }
+        },
+        "translation": {
+          "x": 8.460092103335127,
+          "y": 9.029458262997798
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6389769582886374
+        },
+        "angularVelocity": {
+          "z": 0.03491346680619916
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9999262163537107
+            },
+            "real": 0.012147503799223986
+          }
+        },
+        "translation": {
+          "x": 8.352990118873079,
+          "y": 9.033740509129085
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6317098319420619
+        },
+        "angularVelocity": {
+          "z": 0.04867427543947575
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.9999758739821344
+            },
+            "real": 0.0069463266311555645
+          }
+        },
+        "translation": {
+          "x": 8.232061397635544,
+          "y": 9.03621830942091
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6313000333585027
+        },
+        "angularVelocity": {
+          "z": 0.03936102162933887
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": 0.999989552550627
+            },
+            "real": 0.004571081884698098
+          }
+        },
+        "translation": {
+          "x": 8.116759822605987,
+          "y": 9.037684966691101
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6414470836150881
+        },
+        "angularVelocity": {
+          "z": 0.03788392063775223
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.999998582729693
+            },
+            "real": 0.0016836088041052382
+          }
+        },
+        "translation": {
+          "x": 7.980559571334687,
+          "y": 9.038031011595237
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6375901627184891
+        },
+        "angularVelocity": {
+          "z": 0.03353685231258336
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9999927519979234
+            },
+            "real": 0.0038073549374675326
+          }
+        },
+        "translation": {
+          "x": 7.870644299348758,
+          "y": 9.03693479106862
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6379336375124185
+        },
+        "angularVelocity": {
+          "z": 0.029447267179182692
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9999708262611837
+            },
+            "real": 0.007638496352371812
+          }
+        },
+        "translation": {
+          "x": 7.759894178403176,
+          "y": 9.035551269365493
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6365355915745327
+        },
+        "angularVelocity": {
+          "z": 0.03924418750500532
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9999409755965005
+            },
+            "real": 0.010864866456550668
+          }
+        },
+        "translation": {
+          "x": 7.651302516860236,
+          "y": 9.032085214670763
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6338851795589101
+        },
+        "angularVelocity": {
+          "z": 0.04043569508574266
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9998964792933338
+            },
+            "real": 0.014388561317788475
+          }
+        },
+        "translation": {
+          "x": 7.525536202263728,
+          "y": 9.029142501420283
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.626080697945978
+        },
+        "angularVelocity": {
+          "z": 0.018363260125855485
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9998698127836707
+            },
+            "real": 0.01613559679551306
+          }
+        },
+        "translation": {
+          "x": 7.413107060532132,
+          "y": 9.02316966051757
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6323495315396427
+        },
+        "angularVelocity": {
+          "z": 0.027663100762348812
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9998169744040993
+            },
+            "real": 0.019131588889383967
+          }
+        },
+        "translation": {
+          "x": 7.289532521180284,
+          "y": 9.018659971230386
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6367345151849545
+        },
+        "angularVelocity": {
+          "z": 0.019870395056269356
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9997541755211159
+            },
+            "real": 0.022171795779629345
+          }
+        },
+        "translation": {
+          "x": 7.1738152997157405,
+          "y": 9.010360856813929
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6396173582845759
+        },
+        "angularVelocity": {
+          "z": 0.01810240905573838
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.999696055149982
+            },
+            "real": 0.024653545740197933
+          }
+        },
+        "translation": {
+          "x": 7.051473889712275,
+          "y": 9.004685442671178
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6377062964853556
+        },
+        "angularVelocity": {
+          "z": 0.014922180200607493
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9996564520003505
+            },
+            "real": 0.026210264669991257
+          }
+        },
+        "translation": {
+          "x": 6.945173011285798,
+          "y": 8.994794113873212
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6320943061825489
+        },
+        "angularVelocity": {
+          "z": 0.018316677173008618
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9995994930862138
+            },
+            "real": 0.028299353734394454
+          }
+        },
+        "translation": {
+          "x": 6.82148900304467,
+          "y": 8.987985575748898
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6370458516733267
+        },
+        "angularVelocity": {
+          "z": 0.018236067818265672
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9995335957735538
+            },
+            "real": 0.030538351625293093
+          }
+        },
+        "translation": {
+          "x": 6.709362524513874,
+          "y": 8.976102752340855
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6306289460419382
+        },
+        "angularVelocity": {
+          "z": 0.016126304342473495
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9995049594500871
+            },
+            "real": 0.0314616597572344
+          }
+        },
+        "translation": {
+          "x": 6.588127556120344,
+          "y": 8.9685483255137
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6401470191592517
+        },
+        "angularVelocity": {
+          "z": 0.01801510302352367
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9994254775671854
+            },
+            "real": 0.033892695224834665
+          }
+        },
+        "translation": {
+          "x": 6.474222661835132,
+          "y": 8.954965100252695
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6299265416146214
+        },
+        "angularVelocity": {
+          "z": 0.01600012335813988
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9993647142890851
+            },
+            "real": 0.03563941405095502
+          }
+        },
+        "translation": {
+          "x": 6.355354416980152,
+          "y": 8.946618708400674
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6398977151832311
+        },
+        "angularVelocity": {
+          "z": 0.01884756698717642
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9992837887377876
+            },
+            "real": 0.03784058093968348
+          }
+        },
+        "translation": {
+          "x": 6.223429045117073,
+          "y": 8.930075524194034
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.623518241438151
+        },
+        "angularVelocity": {
+          "z": 0.008992640415867328
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9992231499342917
+            },
+            "real": 0.03940934705614815
+          }
+        },
+        "translation": {
+          "x": 6.117660809134464,
+          "y": 8.921889047697045
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6309966095310683
+        },
+        "angularVelocity": {
+          "z": 0.01069927114470385
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9991747597596637
+            },
+            "real": 0.040617723461788824
+          }
+        },
+        "translation": {
+          "x": 6.003121325674118,
+          "y": 8.905148550790003
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6264726615104123
+        },
+        "angularVelocity": {
+          "z": 0.024383652528310783
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9991239190640835
+            },
+            "real": 0.041849663726565976
+          }
+        },
+        "translation": {
+          "x": 5.879889318813819,
+          "y": 8.894888149088475
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6319082947138893
+        },
+        "angularVelocity": {
+          "z": 0.011122530804925724
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9990492554148782
+            },
+            "real": 0.04359570225351724
+          }
+        },
+        "translation": {
+          "x": 5.768441827539012,
+          "y": 8.877169397707432
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6208211295481588
+        },
+        "angularVelocity": {
+          "z": 0.005222109503037487
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9990092053177287
+            },
+            "real": 0.04450401881223947
+          }
+        },
+        "translation": {
+          "x": 5.663430922969721,
+          "y": 8.867945692175248
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6413153339597616
+        },
+        "angularVelocity": {
+          "z": 0.020872593833258235
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9989791848749804
+            },
+            "real": 0.0451728700274811
+          }
+        },
+        "translation": {
+          "x": 5.563741537513249,
+          "y": 8.858998223785768
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6411971859698277
+        },
+        "angularVelocity": {
+          "z": 0.010945929698336323
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9989054820095693
+            },
+            "real": 0.04677433068713979
+          }
+        },
+        "translation": {
+          "x": 5.450623700555015,
+          "y": 8.839644957228492
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6364562857534826
+        },
+        "angularVelocity": {
+          "z": 0.007223095241637629
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9988560816264589
+            },
+            "real": 0.04781765571247687
+          }
+        },
+        "translation": {
+          "x": 5.320550017460973,
+          "y": 8.82734615068585
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6384596360193412
+        },
+        "angularVelocity": {
+          "z": -0.0006999199677897132
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9987779864879534
+            },
+            "real": 0.0494219961866131
+          }
+        },
+        "translation": {
+          "x": 5.192678697916736,
+          "y": 8.805380999071131
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6316706940892464
+        },
+        "angularVelocity": {
+          "z": 0.0002565677836840405
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9987016536981587
+            },
+            "real": 0.050941210238498146
+          }
+        },
+        "translation": {
+          "x": 5.0449584626188075,
+          "y": 8.780552397797399
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6238902097981849
+        },
+        "angularVelocity": {
+          "z": 0.009757616695475327
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9986777529224078
+            },
+            "real": 0.05140764357418365
+          }
+        },
+        "translation": {
+          "x": 4.941668755320275,
+          "y": 8.769923594017989
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6296882358132743
+        },
+        "angularVelocity": {
+          "z": 0.009882376472907562
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9986335248973709
+            },
+            "real": 0.05225976416950219
+          }
+        },
+        "translation": {
+          "x": 4.818355243658813,
+          "y": 8.757093437619728
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6513598021225341
+        },
+        "angularVelocity": {
+          "z": 0.012597918512533359
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9981578607973356
+            },
+            "real": 0.06067029692103454
+          }
+        },
+        "translation": {
+          "x": 4.705559412160914,
+          "y": 8.73397401591567
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6371225383736733
+        },
+        "angularVelocity": {
+          "z": 0.07031976800876613
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9976782609857446
+            },
+            "real": 0.06810350619799668
+          }
+        },
+        "translation": {
+          "x": 4.56913002936213,
+          "y": 8.716369994882829
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6329929146412395
+        },
+        "angularVelocity": {
+          "z": 0.07710949857486962
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9970138988000922
+            },
+            "real": 0.077222312834048
+          }
+        },
+        "translation": {
+          "x": 4.466320896002313,
+          "y": 8.691146581337783
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.627718216824715
+        },
+        "angularVelocity": {
+          "z": 0.07875970024521535
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9966641535339313
+            },
+            "real": 0.08161228498511901
+          }
+        },
+        "translation": {
+          "x": 4.355926995025807,
+          "y": 8.67355897206049
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6351674260279924
+        },
+        "angularVelocity": {
+          "z": 0.08029059840655509
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9958023642476619
+            },
+            "real": 0.09152951086270966
+          }
+        },
+        "translation": {
+          "x": 4.250672829891826,
+          "y": 8.64469383742131
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6242156421621521
+        },
+        "angularVelocity": {
+          "z": 0.09691261769413242
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9948689168720779
+            },
+            "real": 0.10117231954333383
+          }
+        },
+        "translation": {
+          "x": 4.130921212995457,
+          "y": 8.621488375329802
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6300810245334904
+        },
+        "angularVelocity": {
+          "z": 0.07759892646772693
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9942567817734707
+            },
+            "real": 0.10702080123724177
+          }
+        },
+        "translation": {
+          "x": 4.028751893613212,
+          "y": 8.59015244692077
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6297006863615695
+        },
+        "angularVelocity": {
+          "z": 0.08751318713156978
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9922937185450353
+            },
+            "real": 0.1239079341126561
+          }
+        },
+        "translation": {
+          "x": 3.8652203074203246,
+          "y": 8.54224971518206
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6377971150130383
+        },
+        "angularVelocity": {
+          "z": 0.09304756079577856
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9908154793634925
+            },
+            "real": 0.13522087802441082
+          }
+        },
+        "translation": {
+          "x": 3.7667489100572826,
+          "y": 8.516134322313913
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6264784921455842
+        },
+        "angularVelocity": {
+          "z": 0.1239675724836728
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.989673189021315
+            },
+            "real": 0.14334217429765927
+          }
+        },
+        "translation": {
+          "x": 3.655670261452222,
+          "y": 8.483830929865544
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6268742420182599
+        },
+        "angularVelocity": {
+          "z": 0.15852189870787362
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.986883880575275
+            },
+            "real": 0.1614317387030396
+          }
+        },
+        "translation": {
+          "x": 3.5442239278033143,
+          "y": 8.439399422696635
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.622723168604726
+        },
+        "angularVelocity": {
+          "z": 0.13234109822509407
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9838591857734165
+            },
+            "real": 0.17894441195318184
+          }
+        },
+        "translation": {
+          "x": 3.446646585674511,
+          "y": 8.404173291589423
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6177571064337317
+        },
+        "angularVelocity": {
+          "z": 0.127292532585877
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9803385445237651
+            },
+            "real": 0.19732292852333658
+          }
+        },
+        "translation": {
+          "x": 3.321710747117749,
+          "y": 8.346776848413652
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6446902011098975
+        },
+        "angularVelocity": {
+          "z": 0.1509734849951549
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9782403109621621
+            },
+            "real": 0.20747504430329072
+          }
+        },
+        "translation": {
+          "x": 3.222728362520235,
+          "y": 8.303971793806078
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6415049578035692
+        },
+        "angularVelocity": {
+          "z": 0.04450168344187804
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9770109531508148
+            },
+            "real": 0.21318911187801398
+          }
+        },
+        "translation": {
+          "x": 3.111694209700777,
+          "y": 8.246393120485843
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6352353085110144
+        },
+        "angularVelocity": {
+          "z": 0.0740859582154181
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.976456512879843
+            },
+            "real": 0.21571434457294902
+          }
+        },
+        "translation": {
+          "x": 3.0107576949931785,
+          "y": 8.20002198363323
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6387842182015494
+        },
+        "angularVelocity": {
+          "z": 0.06067953725043827
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9751555682539627
+            },
+            "real": 0.2215211450478056
+          }
+        },
+        "translation": {
+          "x": 2.9090528679030867,
+          "y": 8.144098013985975
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6335115546051163
+        },
+        "angularVelocity": {
+          "z": 0.0321615244855353
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.973687200609181
+            },
+            "real": 0.22788864686477134
+          }
+        },
+        "translation": {
+          "x": 2.801627803742585,
+          "y": 8.091930248228886
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6457614181989523
+        },
+        "angularVelocity": {
+          "z": 0.08727902820645748
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.969748737078422
+            },
+            "real": 0.24410527838374496
+          }
+        },
+        "translation": {
+          "x": 2.6935451803962223,
+          "y": 8.028838166635989
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6334207635790824
+        },
+        "angularVelocity": {
+          "z": 0.11433058456774661
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9660624075272075
+            },
+            "real": 0.2583087779436379
+          }
+        },
+        "translation": {
+          "x": 2.5704778299957662,
+          "y": 7.961346070868945
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6424888260482823
+        },
+        "angularVelocity": {
+          "z": 0.1374696576184023
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9640160133737078
+            },
+            "real": 0.2658441760864114
+          }
+        },
+        "translation": {
+          "x": 2.461660085722875,
+          "y": 7.889628915464156
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.639303965353712
+        },
+        "angularVelocity": {
+          "z": 0.14011002555020516
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9589606091282027
+            },
+            "real": 0.2835393273259747
+          }
+        },
+        "translation": {
+          "x": 2.3673779638454513,
+          "y": 7.83113522257983
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.626032443272794
+        },
+        "angularVelocity": {
+          "z": 0.22423305481064193
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9524518001901967
+            },
+            "real": 0.304689297997901
+          }
+        },
+        "translation": {
+          "x": 2.2876822307377607,
+          "y": 7.768909403711764
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6206634025418013
+        },
+        "angularVelocity": {
+          "z": 0.1868954223997525
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9451556880665591
+            },
+            "real": 0.3266201544844244
+          }
+        },
+        "translation": {
+          "x": 2.2037500984226885,
+          "y": 7.706302737825086
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6253456337113507
+        },
+        "angularVelocity": {
+          "z": 0.1999453951124773
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9413465470013797
+            },
+            "real": 0.3374413703868855
+          }
+        },
+        "translation": {
+          "x": 2.113862160229375,
+          "y": 7.62691171403325
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6328094253891048
+        },
+        "angularVelocity": {
+          "z": 0.19491394257698763
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9329832910500199
+            },
+            "real": 0.35991968357047915
+          }
+        },
+        "translation": {
+          "x": 2.0412336739546113,
+          "y": 7.563516101480925
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.629864821747147
+        },
+        "angularVelocity": {
+          "z": 0.21369358939878236
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9227557797163826
+            },
+            "real": 0.3853852241589069
+          }
+        },
+        "translation": {
+          "x": 1.9784280490838744,
+          "y": 7.498356986521289
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6278494522050144
+        },
+        "angularVelocity": {
+          "z": 0.31110528335042825
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.9154608208911688
+            },
+            "real": 0.40240711401920753
+          }
+        },
+        "translation": {
+          "x": 1.8932567168232475,
+          "y": 7.411117371177651
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.631883877761247
+        },
+        "angularVelocity": {
+          "z": 0.32344422835492054
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.8996074816397255
+            },
+            "real": 0.4366994149043837
+          }
+        },
+        "translation": {
+          "x": 1.839848969195845,
+          "y": 7.341094170184991
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6203943197707485
+        },
+        "angularVelocity": {
+          "z": 0.3335704875248107
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.8830448149766681
+            },
+            "real": 0.46928866888389925
+          }
+        },
+        "translation": {
+          "x": 1.776901894198069,
+          "y": 7.258457078783877
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6256800623060379
+        },
+        "angularVelocity": {
+          "z": 0.34278165965621993
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.8741099261545766
+            },
+            "real": 0.4857281513336866
+          }
+        },
+        "translation": {
+          "x": 1.7251220640886977,
+          "y": 7.1735960381434705
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6426213677729338
+        },
+        "angularVelocity": {
+          "z": 0.29984240695761805
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.8547554332520173
+            },
+            "real": 0.5190309714517585
+          }
+        },
+        "translation": {
+          "x": 1.6836669037022904,
+          "y": 7.1002829569849935
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6378034480668803
+        },
+        "angularVelocity": {
+          "z": 0.35067273211609373
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.8339757736956364
+            },
+            "real": 0.551801059158792
+          }
+        },
+        "translation": {
+          "x": 1.6403459623745067,
+          "y": 7.012591628709853
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.5888184677331164
+        },
+        "angularVelocity": {
+          "z": 0.3396433387521449
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.823063281736428
+            },
+            "real": 0.5679496758140298
+          }
+        },
+        "translation": {
+          "x": 1.6004612933250144,
+          "y": 6.916688878581429
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6222270393497195
+        },
+        "angularVelocity": {
+          "z": 0.3369144118695855
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.8022845754407719
+            },
+            "real": 0.5969417559610153
+          }
+        },
+        "translation": {
+          "x": 1.5714736150007742,
+          "y": 6.831829159477795
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.639067696470038
+        },
+        "angularVelocity": {
+          "z": 0.31670296680289045
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.7848119888427414
+            },
+            "real": 0.6197339285279617
+          }
+        },
+        "translation": {
+          "x": 1.5411707555343965,
+          "y": 6.722558410080286
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6342332001756886
+        },
+        "angularVelocity": {
+          "z": 0.2465438934685601
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.7679756619652202
+            },
+            "real": 0.6404790259087974
+          }
+        },
+        "translation": {
+          "x": 1.512323778287316,
+          "y": 6.587131521586688
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6363460488110046
+        },
+        "angularVelocity": {
+          "z": 0.2314692577461297
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.7510319316686427
+            },
+            "real": 0.6602658840301135
+          }
+        },
+        "translation": {
+          "x": 1.4967045165983075,
+          "y": 6.4985632646788725
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6308821434199825
+        },
+        "angularVelocity": {
+          "z": 0.23676292322804113
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.7423458976644518
+            },
+            "real": 0.6700168417441156
+          }
+        },
+        "translation": {
+          "x": 1.4838895827739502,
+          "y": 6.391450393229663
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6248885128077141
+        },
+        "angularVelocity": {
+          "z": 0.23761377115966692
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.7255665189314229
+            },
+            "real": 0.6881520374203198
+          }
+        },
+        "translation": {
+          "x": 1.4729649396901805,
+          "y": 6.274388147653379
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6198091779025292
+        },
+        "angularVelocity": {
+          "z": 0.14744245172956902
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.7147469829093601
+            },
+            "real": 0.6993831213447798
+          }
+        },
+        "translation": {
+          "x": 1.46569236948921,
+          "y": 6.173771112230478
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6178255710354157
+        },
+        "angularVelocity": {
+          "z": 0.1515197696104737
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.7035753638102804
+            },
+            "real": 0.7106206494601965
+          }
+        },
+        "translation": {
+          "x": 1.4653771535540732,
+          "y": 6.058048724166265
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6329692131084408
+        },
+        "angularVelocity": {
+          "z": 0.14042535440053822
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.6926342790273715
+            },
+            "real": 0.7212889542452686
+          }
+        },
+        "translation": {
+          "x": 1.4681841999764542,
+          "y": 5.934165904873459
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6422135529406507
+        },
+        "angularVelocity": {
+          "z": 0.13307050356994707
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.6871504615120033
+            },
+            "real": 0.7265151362799269
+          }
+        },
+        "translation": {
+          "x": 1.4702969031567932,
+          "y": 5.82921928548784
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6315806766528146
+        },
+        "angularVelocity": {
+          "z": 0.15449180299277582
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.6758976841114808
+            },
+            "real": 0.7369954685157413
+          }
+        },
+        "translation": {
+          "x": 1.4766658498150718,
+          "y": 5.7058687826681425
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.5879972642729744
+        },
+        "angularVelocity": {
+          "z": 0.13704517778810854
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.6650161996546055
+            },
+            "real": 0.7468289323512755
+          }
+        },
+        "translation": {
+          "x": 1.487810046521456,
+          "y": 5.6002922749356365
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6341365869534801
+        },
+        "angularVelocity": {
+          "z": 0.12390274553939393
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.6544552724126926
+            },
+            "real": 0.7561007184305728
+          }
+        },
+        "translation": {
+          "x": 1.5016203694464831,
+          "y": 5.489251642730677
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6413513624089962
+        },
+        "angularVelocity": {
+          "z": 0.11498113766693122
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.6490427075303451
+            },
+            "real": 0.760751972591382
+          }
+        },
+        "translation": {
+          "x": 1.5164624138866454,
+          "y": 5.3781274152656735
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6401821886981369
+        },
+        "angularVelocity": {
+          "z": 0.11762222309669837
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.6385044703053854
+            },
+            "real": 0.7696181140020285
+          }
+        },
+        "translation": {
+          "x": 1.53885063729674,
+          "y": 5.254401590432382
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6355804926507913
+        },
+        "angularVelocity": {
+          "z": 0.13283113917383935
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.6277499147432419
+            },
+            "real": 0.7784150849899124
+          }
+        },
+        "translation": {
+          "x": 1.5577006405454576,
+          "y": 5.157390809094237
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6246103789634323
+        },
+        "angularVelocity": {
+          "z": 0.13198876206565477
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.6171159401951116
+            },
+            "real": 0.7868722363618528
+          }
+        },
+        "translation": {
+          "x": 1.5812362409202885,
+          "y": 5.054137191274684
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6392301419981696
+        },
+        "angularVelocity": {
+          "z": 0.120468009269367
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.6062137953494922
+            },
+            "real": 0.7953017253394865
+          }
+        },
+        "translation": {
+          "x": 1.6153537677520282,
+          "y": 4.9193265378186775
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6345186378371236
+        },
+        "angularVelocity": {
+          "z": 0.11742443822442417
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.6008151847759774
+            },
+            "real": 0.7993879619700363
+          }
+        },
+        "translation": {
+          "x": 1.6433734438200556,
+          "y": 4.820809771184516
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.634058704765922
+        },
+        "angularVelocity": {
+          "z": 0.11823990938904623
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.5897689664946764
+            },
+            "real": 0.8075720191783525
+          }
+        },
+        "translation": {
+          "x": 1.6729420483656745,
+          "y": 4.7233621466495075
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6313258942668625
+        },
+        "angularVelocity": {
+          "z": 0.13508610635862195
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.5786938996954067
+            },
+            "real": 0.8155448304387213
+          }
+        },
+        "translation": {
+          "x": 1.7057496763125615,
+          "y": 4.6250128701890265
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6336485836288971
+        },
+        "angularVelocity": {
+          "z": 0.12569582597439694
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.573042221374996
+            },
+            "real": 0.8195258461583808
+          }
+        },
+        "translation": {
+          "x": 1.7474883048234453,
+          "y": 4.506050549847391
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6572791525642355
+        },
+        "angularVelocity": {
+          "z": 0.12928703376731362
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.5622915176270346
+            },
+            "real": 0.8269390843373449
+          }
+        },
+        "translation": {
+          "x": 1.7928922094115403,
+          "y": 4.389079886389811
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6318640281818064
+        },
+        "angularVelocity": {
+          "z": 0.1355953147439282
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.5520365037630117
+            },
+            "real": 0.8338199437007431
+          }
+        },
+        "translation": {
+          "x": 1.8365057891505983,
+          "y": 4.284143511469799
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6179003735847417
+        },
+        "angularVelocity": {
+          "z": 0.11262171926027921
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.5415313391978845
+            },
+            "real": 0.8406805627981093
+          }
+        },
+        "translation": {
+          "x": 1.8818319245278694,
+          "y": 4.181848776552523
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6428496871496243
+        },
+        "angularVelocity": {
+          "z": 0.1214589003315078
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.5304865074059967
+            },
+            "real": 0.8476933793891441
+          }
+        },
+        "translation": {
+          "x": 1.9246445188134926,
+          "y": 4.093124233030531
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6355424186260745
+        },
+        "angularVelocity": {
+          "z": 0.12563976275707378
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.5252914341435931
+            },
+            "real": 0.8509223873041343
+          }
+        },
+        "translation": {
+          "x": 1.978830431300437,
+          "y": 3.9837159577411043
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6266288068663891
+        },
+        "angularVelocity": {
+          "z": 0.09806838991186007
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.5137319844041895
+            },
+            "real": 0.8579507259744779
+          }
+        },
+        "translation": {
+          "x": 2.0258643804020218,
+          "y": 3.894513096768573
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6269682337082554
+        },
+        "angularVelocity": {
+          "z": 0.11247835058487361
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.502640186221113
+            },
+            "real": 0.8644957161233391
+          }
+        },
+        "translation": {
+          "x": 2.0864260755421733,
+          "y": 3.7854409488138305
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6405427726428865
+        },
+        "angularVelocity": {
+          "z": 0.1281779856180136
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.49087376876644323
+            },
+            "real": 0.8712307060343021
+          }
+        },
+        "translation": {
+          "x": 2.1461417819876916,
+          "y": 3.6855713931698264
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6427011915697586
+        },
+        "angularVelocity": {
+          "z": 0.1469860496097783
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.4758312714122102
+            },
+            "real": 0.8795365831767542
+          }
+        },
+        "translation": {
+          "x": 2.212103080011453,
+          "y": 3.5799846977279755
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6426412727913856
+        },
+        "angularVelocity": {
+          "z": 0.14731526659379102
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.4618419296518807
+            },
+            "real": 0.8869622494872188
+          }
+        },
+        "translation": {
+          "x": 2.2735565773246296,
+          "y": 3.4915219683454928
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6219837994556184
+        },
+        "angularVelocity": {
+          "z": 0.14242413870266077
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.45425231432907415
+            },
+            "real": 0.8908730745323264
+          }
+        },
+        "translation": {
+          "x": 2.33655848544251,
+          "y": 3.402098676451597
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.622052172342523
+        },
+        "angularVelocity": {
+          "z": 0.14661691510012487
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.43832974482235043
+            },
+            "real": 0.8988142382071911
+          }
+        },
+        "translation": {
+          "x": 2.397829922499035,
+          "y": 3.323763160733504
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6361816991532676
+        },
+        "angularVelocity": {
+          "z": 0.14382090829879102
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.42328883945504825
+            },
+            "real": 0.9059947893850154
+          }
+        },
+        "translation": {
+          "x": 2.478616378435305,
+          "y": 3.2234967488636066
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6426574395307709
+        },
+        "angularVelocity": {
+          "z": 0.1720825915902936
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.405466838522085
+            },
+            "real": 0.914109754274018
+          }
+        },
+        "translation": {
+          "x": 2.5479645269814557,
+          "y": 3.145095519226104
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6372523950777983
+        },
+        "angularVelocity": {
+          "z": 0.20998747486700503
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.3849814950449357
+            },
+            "real": 0.9229242918424925
+          }
+        },
+        "translation": {
+          "x": 2.642667835555941,
+          "y": 3.0435976332632526
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6241708096955777
+        },
+        "angularVelocity": {
+          "z": 0.2163684130392174
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.3616070047856036
+            },
+            "real": 0.9323306141546487
+          }
+        },
+        "translation": {
+          "x": 2.717067921614496,
+          "y": 2.972699622022942
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6243495233220177
+        },
+        "angularVelocity": {
+          "z": 0.28711029462131077
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.34304970848515337
+            },
+            "real": 0.9393172507242967
+          }
+        },
+        "translation": {
+          "x": 2.8136166273494734,
+          "y": 2.888291266096966
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6201722988614016
+        },
+        "angularVelocity": {
+          "z": 0.40812582821080656
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.27400297221113357
+            },
+            "real": 0.9617288449555128
+          }
+        },
+        "translation": {
+          "x": 2.9239480705105283,
+          "y": 2.8090621649389917
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6333155059832447
+        },
+        "angularVelocity": {
+          "z": 0.3947480861203115
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.2547436456169831
+            },
+            "real": 0.967008621997637
+          }
+        },
+        "translation": {
+          "x": 3.035302653897972,
+          "y": 2.7438129248831284
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.6264365406310525
+        },
+        "angularVelocity": {
+          "z": 0.31947962564410276
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.20774516693003542
+            },
+            "real": 0.9781829816640707
+          }
+        },
+        "translation": {
+          "x": 3.1192126720971194,
+          "y": 2.7039849888770404
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.5518620058482834
+        },
+        "angularVelocity": {
+          "z": 0.17857440112519327
+        }
+      }
+    },
+    {
+      "aFromB": {
+        "rotation": {
+          "unitQuaternion": {
+            "imag": {
+              "z": -0.1915806424017169
+            },
+            "real": 0.9814768756608305
+          }
+        },
+        "translation": {
+          "x": 3.2054764737237855,
+          "y": 2.6652001011474895
+        }
+      },
+      "frameA": "world",
+      "frameB": "robot",
+      "tangentOfBInA": {
+        "linearVelocity": {
+          "x": 0.1657166095493155
+        },
+        "angularVelocity": {
+          "z": 0.03521716371492316
+        }
+      }
+    }
+  ]
+}
